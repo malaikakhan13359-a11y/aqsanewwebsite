@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <link rel="stylesheet" href="asset/css/style.css">
+        
+
+</head>
+<body>
+  
+  <header class="div123">
+  <div class="top-bar">
+    <button class="location-btn">📍 Change Location - hydrabad</button>
+    <span class="phone">📞 021111432532</span>
+  </div>
+  </header>
+  <!-- Header -->
+</header>
+    <header class="head1">
+    <div class="logo">🍔FOODIE</div>
+    <nav>
+      <ul class="navv-links">
+        <li><a href="index.html">Home</a></li>
+        <li class="dropdown">
+          <a href="recipies.html">Menu ▼</a>
+          <ul class="dropdown-menu">
+            <li><a href="#">Sandwiches</a></li>
+            <li><a href="#">Drinks</a></li>
+            <li><a href="#">Desserts</a></li>
+          </ul>
+        </li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="banner">
+    <!-- <div class="container hero-content"> -->
+      <div class="text1">
+        <h1>BURGER <br> WEEK</h1>
+        <p>It is good time for the great taste of burger</p>
+      </div>
+      <div class="image">
+        <img src ="asset/images/download (9).png" alt="Burger Combo" >
+ <!-- <span class="price-tag">$5 ONLY</span> -->
+      </div>
+    </div>
+  </section> 
+  <style>
+   .banner {
+  background-color: orange;
+  color: #000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px;
+  flex-wrap: wrap;
+}
+
+.text h1 {
+  font-size: 50px;
+  font-weight: bold;
+  line-height: 1.2;
+}
+
+.text p {
+  margin-top: 20px;
+  font-size: 16px;
+  color: #333;
+}
+
+.image img {
+  width: 100%;
+  max-width: 400px;
+}
+
+@media (max-width: 768px) {
+  .banner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .text h1 {
+ font-size: 36px;
+  }
+
+  .text p {
+    font-size: 14px;
+  }
+}
+
+  </style>
+
+  
+ <br> 
+ <br>
+ <br><br><br>
+
+<center>
+ <div class="container5">
+  <span style="--i:1"><img src="asset/images/images (16).jpg" alt=""></span>
+    <span style="--i:2"><img src ="asset/images/images (6).jpg" alt=""></span>
+  <span style="--i:3"><img  src="asset/images/images (11).jpg" alt=""></span>
+  <span style="--i:4"><img src="asset/images/images (13).jpg" alt=""></span>
+  <span style="--i:5"><img src="asset/images/images (2).jpg" alt=""></span>
+    <span style="--6:2"><img src="asset/images/img.jpg" alt=""></span>
+  <span style="--i:7"><img src="asset/images/slid.jpg" alt=""></span>
+  <span style="--i:8"><img src="asset/images/slid4.jpg" alt=""></span>
+   </div>
+
+  </center>
+<style>
+  body{
+    justify-content: center;
+    align-items: center;
+  }
+  img{
+    height: 150px;
+    width: 100px;
+  }
+  .container5{
+    width: 200px;  height: 350px;
+    position: relative;   transform-style: preserve-3d;
+    transform: perspective(1000px);
+    animation: gallery 20s linear infinite;
+    cursor: pointer;
+    
+  }
+  .container5 span{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    transform-style:preserve-3d;
+    transform: rotateY(calc(var(--i)*45deg)) translateZ(220px);
+    -webkit-box-reflect: below 2.5px linear-gradiant (transparent,transparent,black);
+  }
+  .container5 span img{
+    position: absolute;
+    border-radius: 10px;
+    background-origin: 6px ridge gray;
+
+  }
+  @keyframes gallery{
+    0%{
+      transform: perspective(1000px) rotateY(0deg);
+
+    }
+    100%{
+      transform: perspective(1000px) rotateY(260deg);
+    }
+  }
+</style>
+
+ <section class="burger-section">
+  <div class="burger-main">
+    <img src="asset/images/img.jpg" alt="Main Burger">
+    <span class="price-tags">Rs 349</span>
+          <button  class="btn3">Add to Cart</button>
+
+  </div>
+  <br>
+
+  <div class="burger-options">
+    <div class="option">
+      <img src="asset/images/images (4).jpg" alt="Burger 1">
+      <p><strong>BURGER</strong><br>Large Special</p>
+            <button class="btn3">Add to Cart</button>
+                  <!-- <button>Add to Cart</button> -->
+
+
+    </div>
+    <div class="option">
+      <img src="asset/images/images (6).jpg" alt="Burger 2">
+      <p><strong>BURGER</strong><br>Spicy Loaded</p>
+            <button  class="btn3">Add to Cart</button>
+
+    </div>
+    <div class="option">
+      <img src="asset/images/images (9).jpg" alt="Burger 3">
+      <p><strong>BURGER</strong><br>Cheese Special</p>
+            <button  class="btn3">Add to Cart</button>
+
+    </div>
+  </div>
+</section>
+<section class="sliders1-section">
+  <section class="sliders-banner1">
+  <img src="asset/images/traditional-salad-with-pieces-medium-rare-grilled-ahi-tuna-sesame-with-fresh-vegetable-salad-rice-plate_2829-18465.avif" alt="Sliders Party In A Box">
+  <div class="banner1-text">
+    <h2>SLIDERS</h2>
+    <p>PARTY IN A BOX</p>
+  </div>
+</section>
+<br>
+
+  <!-- <img ="33ef8b9c0b902154a6cd4103a21275ef.jpg" type="" alt="Sliders Banner" class="banner"/> -->
+
+  <div class="slider1-cards">
+    <div class="card3">
+      <img src="asset/images/images (1).jpg" alt="Chicken Sliders">
+      <h3>Chicken Sliders</h3>
+    </div>
+    <div class="card3">
+      <img src="asset/images/slid.jpg" alt="Beef Sliders">
+      <h3>Beef Sliders</h3>
+    </div>
+    <div class="card3">
+      <img src="asset/images/slid4.jpg" alt="Party Box">
+      <h3>Party Box</h3>
+    </div>
+  </div>
+</section>
+
+
+
+  <!-- Cards Section -->
+   <center>
+             <h1>Our New Burgers</h1>
+</center>
+  <section class="cards container">
+    <div class="card">
+      <img src="asset/images/images (9).jpg" alt="Burger">
+      <h3>Try Out Today</h3>
+      <br>
+      <p>Most Popular Burger</p>
+            <button class="btn3">Add to Cart</button>
+
+    </div>
+    <div class="card">
+      <img src="asset/images/download (16).jpg" alt="Burger">
+      <h3>Try Out Today</h3> <br>
+
+      <p>Most Fun More Taste</p>
+            <button class="btn3">Add to Cart</button>
+
+    </div>
+    <div class="card">
+      <img src="asset/images/download (18).jpg" alt="Burger" height="80px">
+      <h3>Try Out Today</h3>
+      <br>
+      <p>Fresh & Chili</p>
+            <button class="btn3">Add to Cart</button>
+
+    </div>
+  </section>
+   <div class="container3">
+  <!-- <button class="dropdown-btn1" onclick="toggleDropdown()"> Family Combo Meal 3 ▼</button> -->
+   <img class="dropdown-btn1" onclick="toggleDropdown()"  src="asset/images/images (11).jpg" alt=""> 
+   <center>
+     <button class="dropdown-btn1" onclick="toggleDropdown()"> Family Combo Meal 3 ▼</button> </center>
+
+  
+  <div id="dropdown-content" class="dropdown-content1">
+    <div class="combo">
+      <div class="combo-img">
+        <img src="asset/images/images (12).jpg" alt="Combo Meal" />
+      </div>
+      <div class="combo-details">
+        <h2>Rs. 2499</h2>
+        <p>Any 2 premium burgers, 1 gourmet fries, and 2 soft drinks.</p>
+        
+        <form>
+          <h3>Premium Burger 01</h3>
+          <label><input type="radio" name="burger1"> Cruncho Burger - Beef</label><br>
+          <label><input type="radio" name="burger1"> Cruncho Burger - Chicken</label><br>
+          <label><input type="radio" name="burger1"> Messy Meat - Beef</label><br>
+
+          <h3>Premium Burger 02</h3>
+ <label><input type="radio" name="burger2"> Cruncho Burger - Beef</label><br>
+          <label><input type="radio" name="burger2"> Cruncho Burger - Chicken</label><br>
+          <label><input type="radio" name="burger2"> Messy Meat - Beef</label><br>
+
+          <button class="add-cart">Add to Cart - Rs. 2499</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+function toggleDropdown() {
+  const content = document.getElementById("dropdown-content");
+  content.classList.toggle("show");
+}
+</script>
+    <!-- Footer Button -->
+  <div class="footer-cta">
+    <button>ALWAYS TASTEY BURGER</button>
+  </div>
+   <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet">
+<center>
+  <section class="menu-section">
+    <h2 class="section-title">CHOOSE & ENJOY</h2>
+    <p class="section-subtitle">Whether you crave classic flavors or daring combinations, our burgers are crafted to satisfy every taste bud...</p>
+</center>
+    <div class="burger-menu">
+      <div class="burger-card">
+        <img src="asset/images/images (7).jpg" alt="Chicken Burger">
+        <h3>Chicken Burger</h3>
+        <p>Sink your teeth into the savory perfection of our Chicken Burger.</p>
+              <button class="btn3">Add to Cart</button>
+
+      </div>
+      <div class="burger-card">
+        <img src="asset/images/download (8).jpg" alt="Veggie Delight Burger">
+        <h3>Veggie Delight Burger</h3>
+        <p>Explore the vibrant flavor of our Veggie Delight Burger, a celebration of freshness and wholesomeness.</p>
+              <button class="btn3">Add to Cart</button>
+
+      </div>
+      <div class="burger-card">
+        <img src="asset/images/download (9).jpg" alt="BBQ Bacon Burger">
+        <h3>BBQ Bacon Burger</h3>
+        <p>Indulge in a symphony of smoky, savory flavors with our BBQ Bacon Burger.</p>
+              <button class="btn3">Add to Cart</button>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="reservation-section">
+    <h4 class="reservation-subtitle">RESERVATION</h4>
+    <h2 class="reservation-title">BOOK YOUR TABLE</h2>
+<div>
+    <form class="reservation-form">
+      <input type="text" placeholder="NAME" required>
+      <input type="email" placeholder="EMAIL" required>
+      <input type="date" required>
+      <input type="number" placeholder="PEOPLE" required>
+      <button type="submit">FIND TABLE</button>
+    </form>
+    </div>
+  </section>
+  <!-- Footer -->
+<footer>
+  <div class="footer-container">
+    <div class="footer-col">
+            <h1 class="h12">🍔FOODIE</h1>
+
+      <h4>About</h4>
+<ul>
+        <li><a href="#">Who we are</a></li>
+        <li><a href="#">Careers</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#">Our Menu</a></li>
+        <li><a href="#">Offers</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Support</h4>
+      <ul>
+        <li><a href="#">FAQs</a></li>
+        <li><a href="#">Help</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Get in Touch</h4>
+      <ul>
+        <li><a href="#">Email us</a></li>
+        <li><a href="#">Social Media</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+      <link href="https://fonts.googleapis.com/css2?family=Butterfly+Kids&display=swap" rel="stylesheet">
+
+
+
+
+    
+</body>
+</html>
